@@ -14,7 +14,9 @@
 
 <!-- ===== NAVIGATION ===== -->
 <nav id="navbar" aria-label="Hauptnavigation">
-  <a href="#hero" class="nav-logo">Il Futuro</a>
+  <a href="#hero" class="nav-logo">
+    <img src="logo.png" alt="Pizzeria Il Futuro" />
+  </a>
   <ul class="nav-links">
     <li><a href="#ueber-uns">Über uns</a></li>
     <li><a href="#speisekarte">Speisekarte</a></li>
@@ -34,30 +36,44 @@
 
 <!-- ===== HERO ===== -->
 <section id="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
 
-  <div class="hero-content">
-    <!-- Logo placeholder -->
-    <div class="logo-placeholder fade-in" aria-label="Logo Platzhalter">
-      LOGO<br>HIER<br>EINFÜGEN
-    </div>
+  <!-- Left: cream text panel -->
+  <div class="hero-text-panel">
+    <img
+      src="logo.png"
+      alt="Pizzeria Il Futuro Logo"
+      class="hero-logo fade-in"
+    />
 
-    <span class="hero-tagline-top fade-in fade-in-delay-1">Köln-Kalk · Seit Jahren mit Herz</span>
+    <span class="hero-eyebrow fade-in fade-in-delay-1">Köln-Kalk</span>
 
-    <h1 class="fade-in fade-in-delay-2">Pizzeria Il Futuro</h1>
+    <h1 class="fade-in fade-in-delay-2">Pizzeria<br>Il Futuro</h1>
 
     <div class="hero-divider fade-in fade-in-delay-2" aria-hidden="true"></div>
 
     <p class="hero-script fade-in fade-in-delay-3">
-      Echte Pizza. Echtes Köln.&nbsp;&nbsp;·&nbsp;&nbsp;<em>La pizza come si deve.</em>
+      Echte Pizza. Echtes Köln.<br>
+      <em>Forno a Legna · Ingredienti Italiani.</em>
     </p>
 
     <a href="#speisekarte" class="btn-primary fade-in fade-in-delay-4">
       Zur Speisekarte
     </a>
+
+    <div class="hero-meta fade-in fade-in-delay-4" aria-hidden="true">
+      <span>Johann-Mayer-Str. 1</span>
+      <span class="hero-meta-dot">·</span>
+      <span>Köln-Kalk</span>
+      <span class="hero-meta-dot">·</span>
+      <span>0221 87084735</span>
+    </div>
   </div>
 
-  <div class="scroll-hint" aria-hidden="true">Scrollen</div>
+  <!-- Right: photo panel -->
+  <div class="hero-photo-panel" role="img" aria-label="Pizza aus dem Steinofen">
+    <div class="hero-photo-bg" aria-hidden="true"></div>
+  </div>
+
 </section>
 
 <!-- ===== ÜBER UNS ===== -->
@@ -573,9 +589,11 @@
 
 <!-- ===== FOOTER ===== -->
 <footer>
-  <div class="footer-logo-placeholder" aria-label="Logo Platzhalter">
-    LOGO<br>HIER
-  </div>
+  <img
+    src="logo.png"
+    alt="Pizzeria Il Futuro Logo"
+    style="width:90px;height:auto;margin-bottom:1.25rem;opacity:0.9;"
+  />
 
   <div class="footer-name">Pizzeria Il Futuro</div>
   <div class="footer-tagline">Echte Pizza. Echtes Köln.</div>
